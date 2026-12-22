@@ -1,4 +1,3 @@
-
 #!/usr/bin/env python3
 
 first_number = int(input("Enter the first number: "))
